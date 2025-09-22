@@ -1,0 +1,7 @@
+/**/dist
+/**/node_modules
+/**/build
+/**/.evershop
+/**/coverage
+.DS_Store
+/**/media

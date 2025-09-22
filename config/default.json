@@ -1,0 +1,16 @@
+{
+  "shop": {
+    "language": "ro",
+    "currency": "RON"
+  },
+  "system": {
+    "extensions": [
+      {
+        "name": "sample",
+        "resolve": "extensions/sample",
+        "enabled": true
+      }
+    ],
+    "theme": "sample"
+  }
+}
